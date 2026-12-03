@@ -20,12 +20,12 @@ VALIDATE(){
     fi
 }
 
-dnf install nginx -y | tee -a "$LOG_FILE"
+dnf install nginx -y &>>$LOG_FILE
 VALIDATE $? "Nginx web server"
 
-dnf install mysql-server -y | tee -a "$LOG_FILE"
+dnf install mysql-server -y &>>$LOG_FILE
 VALIDATE $? "MySQL server"
 
-dnf install nodejs -y | tee -a "$LOG_FILE"
+dnf install nodejs -y &>>$LOG_FILE
 VALIDATE $? "Node.js"
 

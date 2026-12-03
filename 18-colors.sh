@@ -27,12 +27,12 @@ VALIDATE(){
 
 for package in "$@"
 do
-    dnf list installed "$package" | tee -a "$LOG_FILE"
+    dnf list installed "$package" &>>$LOG_FILE
     if [ $? -eq 0 ]; then
-        echo -e "${Y}$package is already installed. Skipping...${N}" | tee -a "$LOG_FILE"
+        echo -e "${Y}$package is already installed. Skipping...${N}" &>>"$LOG_FILE"
     else
-        echo -e "${B}$package is not installed. Installing...${N}" | tee -a "$LOG_FILE"
-        dnf install "$package" -y | tee -a "$LOG_FILE"
+        echo -e "${B}$package is not installed. Installing...${N}" &>>"$LOG_FILE"
+        dnf install "$package" -y &>>"$LOG_FILE"
         VALIDATE $? "$package"
     fi
 done
