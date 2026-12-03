@@ -2,7 +2,7 @@
 
 USERID=$(id -u)
 LOGS_DIR="/var/log/shell-practice-logs"
-LOG_FILE="$LOGS_DIR/script_logs_$(date +'%Y%m%d_%H%M%S').log"
+LOG_FILE="$LOGS_DIR/$0_$(date +'%Y%m%d_%H%M%S').log"
 
 mkdir -p "$LOGS_DIR"
 
