@@ -29,9 +29,9 @@ for package in "$@"
 do
     dnf list installed "$package" &>>$LOG_FILE
     if [ $? -eq 0 ]; then
-        echo -e "${Y}$package is already installed. Skipping...${N}" &>>"$LOG_FILE"
+        echo -e "${Y}$package is already installed. Skipping...${N}"
     else
-        echo -e "${B}$package is not installed. Installing...${N}" &>>"$LOG_FILE"
+        echo -e "${B}$package is not installed. Installing...${N}"
         dnf install "$package" -y &>>"$LOG_FILE"
         VALIDATE $? "$package"
     fi
