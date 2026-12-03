@@ -1,0 +1,15 @@
+#!/bin/bash
+
+echo "The name of this script is: $0"
+echo "The number of arguments passed to the script is: $#"
+echo "The arguments passed to the script are: $@"
+echo "The process ID of the script is: $$"
+echo "The exit status of the last command executed is: $?"
+echo "The current user is: $USER"
+echo "The current working directory is: $PWD"
+echo "The home directory of the current user is: $HOME"
+echo "The shell being used is: $SHELL"
+echo "The operating system is: $OSTYPE"
+echo "The current date and time is: $(date)"
+echo "The current time zone is: $(date +%Z)"
+echo "The current shell version is: $BASH_VERSION"
