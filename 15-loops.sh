@@ -22,6 +22,6 @@ VALIDATE(){
 
 for package in $@
 do
-    dnf install "$package" -y &>>"$LOG_FILE"
+    dnf install "$package" -y | tee -a "$LOG_FILE"
     VALIDATE $? "$package"
 done
