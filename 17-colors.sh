@@ -14,4 +14,4 @@ echo -e "${B}This is blue text"
 echo -e "${M}This is magenta text"
 echo -e "${C}This is cyan text"
 
-echo -e "$MHi, I am Hemalatha$N. $GI am a DevOps Engineer$N. $BI have 5 years of experience in DevOps and Cloud technologies.$N"
+echo -e "$M Hi, I am Hemalatha $N. $G I am a DevOps Engineer $N. $B I have 5 years of experience in DevOps and Cloud technologies. $N"
