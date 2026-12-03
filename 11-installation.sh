@@ -18,7 +18,7 @@ else
 fi
 
 echo "insalling mysql server..."
-dnf install mysql-server -y
+dnf install mysql-serve -y
 
 if [ $? -eq 0 ]; then
     echo "MySQL server installed successfully."
