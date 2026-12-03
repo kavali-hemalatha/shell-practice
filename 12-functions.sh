@@ -23,3 +23,4 @@ dnf install mysql-server -y
 VALIDATE $? "MySQL server"
 
 dnf install nodejs -y
+VALIDATE $? "Node.js"
