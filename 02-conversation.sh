@@ -11,4 +11,4 @@ echo "ramesh: That sounds like a valuable tool. I'm sure many people will benefi
 echo "suresh: It's going well. We've been making good progress, and we're planning to launch a beta version soon. We're also gathering feedback from potential users to make improvements before the official release."
 echo "ramesh: That's a smart approach. Getting user feedback early on can really help shape the final product. I'm looking forward to seeing it when it's ready. Keep me posted on the launch date!"
 echo "suresh: Will do! Thanks for your support, Ramesh. I appreciate it."
-echo "ramesh: No problem, Suresh. I'm always happy to support your endeavors. Good luck with the project
+echo "ramesh: No problem, Suresh. I'm always happy to support your endeavors. Good luck with the project!"
