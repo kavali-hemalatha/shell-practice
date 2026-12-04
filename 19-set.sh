@@ -1,8 +1,8 @@
 #!/bin/bash
-#set -e
-#set -x
-#set -ex
-set -u
+#set -e #exit on error
+#set -x #trace execution
+#set -ex #trace execution and exit on error
+set -u #treat unset variables as errors
 
 USERID=$(id -u)
 LOGS_DIR="/var/log/shell-practice-logs"
