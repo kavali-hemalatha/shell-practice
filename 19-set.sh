@@ -1,5 +1,5 @@
 #!/bin/bash
-set -e
+set -x
 
 USERID=$(id -u)
 LOGS_DIR="/var/log/shell-practice-logs"
