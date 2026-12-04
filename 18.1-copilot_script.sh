@@ -1,10 +1,8 @@
 #!/bin/bash
 
 USERID=$(id -u)
-
 LOGS_DIR="/var/log/shell-practice-logs"
 LOG_FILE="$LOGS_DIR/$0_$(date +'%Y%m%d_%H%M%S').log"
-
 R='\e[31m'
 G='\e[32m'
 Y='\e[33m'
